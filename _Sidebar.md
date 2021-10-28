@@ -1,5 +1,6 @@
 * [Home](https://github.com/boostcampwm-2021/web15-TadakTadak/wiki)
 * [👨‍👨‍👦‍👦 데일리 스크럼](https://github.com/boostcampwm-2021/web15-TadakTadak/wiki/%F0%9F%91%A8%E2%80%8D%F0%9F%91%A8%E2%80%8D%F0%9F%91%A6%E2%80%8D%F0%9F%91%A6-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+    - [2021-10-25](https://github.com/boostcampwm-2021/web15-TadakTadak/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC:-2021-10-25)
     - [2021-10-26](https://github.com/boostcampwm-2021/web15-TadakTadak/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC:-2021-10-26)
     - [2021-10-27](https://github.com/boostcampwm-2021/web15-TadakTadak/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC:-2021-10-27)
     - [2021-10-28](https://github.com/boostcampwm-2021/web15-TadakTadak/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC:-2021-10-28)
