@@ -6,5 +6,5 @@
 | zaehuun | jiho-bae | Dev-Beom | hanbyeol |
 
 # 서비스 아키텍처
-![tdtd-infra](https://user-images.githubusercontent.com/66074802/138902673-e13d44f6-0833-4e46-975a-e1ee3e70ba4a.png)
+![infra](https://user-images.githubusercontent.com/66074802/141459748-2d7b50ed-04d6-45e7-a42e-43e24c993fae.png)
 
