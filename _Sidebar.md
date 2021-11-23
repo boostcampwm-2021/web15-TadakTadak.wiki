@@ -18,6 +18,7 @@
 <li><a href="https://github.com/boostcampwm-2021/web15-TadakTadak/wiki/2021-11-11">2021-11-16</a></li>
 <li><a href="https://github.com/boostcampwm-2021/web15-TadakTadak/wiki/2021-11-11">2021-11-17</a></li>
 <li><a href="https://github.com/boostcampwm-2021/web15-TadakTadak/wiki/2021-11-11">2021-11-18</a></li>
+<li><a href="https://github.com/boostcampwm-2021/web15-TadakTadak/wiki/2021-11-11">2021-11-23</a></li>
 </ul> 
 </details>
 
